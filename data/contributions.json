@@ -1,22 +1,22 @@
 {
   "username": "GustavoSousa-coder",
-  "generated_at": "2026-11-28T15:29:58Z",
+  "generated_at": "2026-11-29T15:31:58Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 256,
-  "active_days": 148,
+  "total_contributions": 262,
+  "active_days": 150,
   "avg_per_active_day": 1.7,
   "current_streak": {
-    "length": 131,
+    "length": 133,
     "start": "2026-07-20",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 131,
+    "length": 133,
     "start": "2026-07-20",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-03-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 28
+      "total": 34
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 5
+    },
+    {
+      "date": "2026-11-29",
+      "count": 1
     }
   ]
 }
